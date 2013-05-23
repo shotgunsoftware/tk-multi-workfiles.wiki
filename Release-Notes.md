@@ -6,9 +6,6 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.2.6
 The context is now passed as an additional parameter to the scene operation hook
 
-*Details:*
-The context is not passed as an additional parameter to the scene operation hook
-
 # v0.2.5
 Various tweaks and UI improvements
 
