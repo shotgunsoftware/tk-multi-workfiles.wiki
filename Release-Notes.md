@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.15
+Tank Save-As now uses the fields from the current context in preference to those from the current path
+
 # v0.2.14
 Fixed issue when saving setting on Linux
 
@@ -52,6 +55,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
