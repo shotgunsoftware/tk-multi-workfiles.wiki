@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.5
+Fixed missing project description in File Manager Work Area summary
+
 # v0.3.4
 Improvements to the workflow around opening files using the Shotgun File Manager
 
@@ -89,6 +92,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
