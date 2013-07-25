@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.12
+Minor bug fixes
+
+*Details:*
+- Fix to File Manager that can cause it to error when finding files
+- The correct current entity is now selected in the Change Work Area dialog
+
 # v0.3.11
 Fixed bug when publishes are found without any corresponding work files
 
@@ -114,6 +121,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
