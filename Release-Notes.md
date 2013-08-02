@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.13
+Various features and improvements
+
+*Details:*
+- Added ability to only display files for certain extensions in the file list through the file_extensions setting
+- The New File button is now enabled even if the selected entity is not yet in the path cache
+- Default name used by the save-as dialog can now be set in the configuration
+- Added option to prefer versioning up over using a unique name for the save-as dialog
+- Fixed error when selecting a work area that doesn't contain any files
+- Improved logic when determining a unique name for the save-as dialog
+
 # v0.3.12
 Minor bug fixes
 
@@ -121,6 +132,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
