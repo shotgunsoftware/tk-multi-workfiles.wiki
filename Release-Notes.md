@@ -10,19 +10,19 @@ Updated to work correctly when name is either absent or optional in the configur
 Various features and improvements
 
 *Details:*
-- Added ability to only display files for certain extensions in the file list through the file_extensions setting
-- The New File button is now enabled even if the selected entity is not yet in the path cache
-- Default name used by the save-as dialog can now be set in the configuration
-- Added option to prefer versioning up over using a unique name for the save-as dialog
-- Fixed error when selecting a work area that doesn't contain any files
-- Improved logic when determining a unique name for the save-as dialog
+* Added ability to only display files for certain extensions in the file list through the file_extensions setting
+* The New File button is now enabled even if the selected entity is not yet in the path cache
+* Default name used by the save-as dialog can now be set in the configuration
+* Added option to prefer versioning up over using a unique name for the save-as dialog
+* Fixed error when selecting a work area that doesn't contain any files
+* Improved logic when determining a unique name for the save-as dialog
 
 # v0.3.12
 Minor bug fixes
 
 *Details:*
-- Fix to File Manager that can cause it to error when finding files
-- The correct current entity is now selected in the Change Work Area dialog
+* Fix to File Manager that can cause it to error when finding files
+* The correct current entity is now selected in the Change Work Area dialog
 
 # v0.3.11
 Fixed bug when publishes are found without any corresponding work files
@@ -43,8 +43,8 @@ Improved Softimage Support. Added Photoshop Support.
 Minor bug fixes and addition of more debug output
 
 *Details:*
-- Issue preventing Open commands working in 3dsMax has been fixed
-- Addition of debug output when changing Work Area
+* Issue preventing Open commands working in 3dsMax has been fixed
+* Addition of debug output when changing Work Area
 
 # v0.3.5
 Fixed missing project description in File Manager Work Area summary
@@ -53,9 +53,9 @@ Fixed missing project description in File Manager Work Area summary
 Improvements to the workflow around opening files using the Shotgun File Manager
 
 *Details:*
-- The Publish area now only shows published file details
-- Addition of UI when opening a Publish or Work file if there is a more recent version available
-- Access via right-click to all available versions of Publishes and Work Files
+* The Publish area now only shows published file details
+* Addition of UI when opening a Publish or Work file if there is a more recent version available
+* Access via right-click to all available versions of Publishes and Work Files
 
 # v0.3.3
 Bug fixes and better project support.
@@ -79,9 +79,9 @@ Renames and support for the new name Sgtk.
 Minor UI adjustments, added support for Softimage.
 
 *Details:*
-- Now displays full task status names rather than short ones
-- Double clicking the task in the task pick dialog selects it and closes the UI
-- Added hook logic for softimage
+* Now displays full task status names rather than short ones
+* Double clicking the task in the task pick dialog selects it and closes the UI
+* Added hook logic for Softimage
 
 # v0.2.15
 Tank Save-As now uses the fields from the current context in preference to those from the current path
