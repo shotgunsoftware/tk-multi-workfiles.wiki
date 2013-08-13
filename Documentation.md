@@ -31,6 +31,10 @@ The specified templates must also include the {name} token as part of their defi
 
 With this configuration, artists will not be able to do a Shotgun Save As without populating the {name}, and it will start with a value of 'scene' that can be changed in the UI:
 
+<center>
+![Write Graph](images/mandatory_name.png)
+</center>
+
 ## Optional {name}
 
 The {name} token can also be made optional, meaning artists can enter in a value when saving a file but don't necessarily have to if they don't feel it's needed and/or a studio has a convention where artists "opt in" to the {name} when the work they are doing dictates it.  The 'saveas_default_name' key can still be used in this scenario to set an initial value, but it can also be set to an empty string ('') for the "opt in" case:
@@ -54,6 +58,10 @@ The specified templates must also use the [optional key syntax](https://toolkit.
 
 With this configuration, Shotgun Save As will start up with an empty {name}, and artists can choose to fill it in through the UI:
 
+<center>
+![Write Graph](images/optional_name.png)
+</center>
+
 ## No {name}
 
 Finally, the {name} token can be removed altogether, meaning templates will be fully defined for artists and they will not have to specify anything when saving files through Toolkit.  In this case, the 'saveas_default_name' key in the app configuration is ignored, and the template definitions do not include {name} at all:
@@ -65,3 +73,7 @@ Finally, the {name} token can be removed altogether, meaning templates will be f
     maya_shot_publish: '@shot_root/publish/maya/{Shot}.{Step}.v{version}.ma'
 
 With this configuration, Shotgun Save As will remove the text box that was used to receive text input for the {name} token, and artists will just be presented with the full output filename and path for confirmation before saving:
+
+<center>
+![Write Graph](images/no_name.png)
+</center>
