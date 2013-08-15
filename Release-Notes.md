@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.17
+Added the ability to filter the entity listings in the task switch UI.
+
 # v0.3.16
 Minor adjustments to exception handling in preparation of a context bug fix in the core API. 
 
@@ -141,6 +144,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
