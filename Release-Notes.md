@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.20
+Various fixes and improvements
+
+*Details:*
+* New tasks can now be created from the Select Work Area dialog
+* Change work area is now available from the Work Area context menu allowing the Work Area to be changed without starting a new file
+* Shotgun Save-As now correctly handles non-ascii characters in the name
+
 # v0.3.19
 Added additional debug logging.
 
@@ -154,6 +162,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
