@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.24
+Added option to launch the app at startup. Fixed a bug relating to task creation.
+
 # v0.3.23
 Updated to use the latest version of the widget framework (v0.1.18)
 
@@ -171,6 +174,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
