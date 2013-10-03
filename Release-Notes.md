@@ -4,7 +4,7 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v0.3.29
-Fixed a bug which caused the task browser to fail when tasks are not assigned to a pipeline step.
+Fixed a bug which caused the task browser to fail when tasks are not assigned to an entity.
 
 # v0.3.28
 Motionbuilder hook now prompts user to save unsaved changes before opening another scene
