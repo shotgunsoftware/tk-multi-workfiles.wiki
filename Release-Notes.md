@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.33
+UI Tweaks to address performance when lots of records are displayed
+
+*Details:*
+Instead of displaying all records that are matching a search query, the UI now caps the number of records that are displayed.
+When this happens, a button appears which lets you load the entire dataset if desirable. This speeds up loading and searching.
+
 # v0.3.32
 Create New Task now works correctly from 3dsMax/PyQt
 
@@ -198,6 +205,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
