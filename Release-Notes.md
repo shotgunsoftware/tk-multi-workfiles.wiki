@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.36
+Minor fixes
+
+*Details:*
+- Fixed issue causing an unhandled exception when using save-as and name starts with a number
+- Change work area command is no longer available if there are no sg_entity_types specified in the configuration
+
 # v0.3.35.3
 Minor bug fixes (limited release)
 
@@ -220,6 +227,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
