@@ -3,6 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.40
+Updated to use the latest version of the Widget Framework.
+
+*Details:*
+This resolves a known issue causing thumbnail downloads to fail and in some cases crash when running this app in conjunction with a proxy server.
+
 # v0.3.39
 Updated Perforce integration (limited release)
 
@@ -245,6 +251,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
