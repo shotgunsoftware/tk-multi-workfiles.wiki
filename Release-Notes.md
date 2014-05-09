@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.4.8
+Fixed issue where creating a new task would sometimes break
+
 # v0.4.7
 Added a missing import that could raise an exception when folders for a Task are yet to be created.
 
@@ -288,6 +291,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
