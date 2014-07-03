@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.5.5
+Added setting to allow extra information to be displayed for entities in the Select Work Area and File Manager UIs
+
+*Details:*
+
+- This setting can be used for example to display the Sequence that Shot entities belong to.
+
+
 # v0.5.4
 Fixed issue where Updated By was displaying as Unknown
 
@@ -306,6 +314,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
