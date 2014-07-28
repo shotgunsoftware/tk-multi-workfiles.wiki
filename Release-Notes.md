@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.5.7
+added comments explaining workaround for Hiero bug not emitting kBeforeProjectLoad event
+
+*Details:*
+
+The Foundry has recorded
+> Bug 40413 - Python API - kBeforeProjectLoad event type is not triggered when calling hiero.core.openProject() (only triggered through UI)
+We're working around this by manually emitting the `kBeforeProjectLoad` event. When it's fixed in a future version, this code will have to be wrapped in a version check in order to prevent accidentally  emitting the event twice (once by Hiero, and once by this our code).
+
+
 # v0.5.6
 Various fixes and tweaks
 
@@ -324,6 +334,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
