@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.6.1
+add `sg_task_filters` setting for filtering Tasks in the selector widget
+
+*Details:*
+
+This adds the `sg_task_filters` setting which allows you to add additional filters to control which Tasks are displayed in the Task selector widget when selecting your file to open or changing your context. For example, this can be helpful if you want to only allow artists pick up work for Tasks that are 'ip'.
+
+
 # v0.6.0
 Tweak to allow the app to be used in Mari
 
@@ -344,6 +352,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
