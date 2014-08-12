@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.6.0
+Tweak to allow the app to be used in Mari
+
+*Details:*
+
+- Mari doesn't have the concept of a traditional scene file so it makes no sense for the file manager to be available.
+- Changing the current work area is still needed though
+- This change adds a special case for Mari so that the File Manager command is hidden
+
+
 # v0.5.7
 added comments explaining workaround for Hiero bug not emitting kBeforeProjectLoad event
 
@@ -334,6 +344,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
