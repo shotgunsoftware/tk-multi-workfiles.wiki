@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.6.4
+Added option to specify additional fields to ignore when comparing file versions
+
+*Details:*
+
+This adds a configuration setting that can be used to specify additional fields to ignore in file paths when comparing them to find differing versions of the same file.
+For example, if the file name contains the user initials but all users should see these files as a continuous sequence of versions then this setting can be used to achieve this.
+
+
 # v0.6.3
 Added support for the new 3DS Max Engine supporting MaxPlus and Max version 2015.
 
@@ -363,6 +372,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
