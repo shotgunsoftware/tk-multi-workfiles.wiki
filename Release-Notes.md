@@ -8,7 +8,7 @@ Adds Photoshop PSB support.
 
 *Details:*
 
-This release adds Photoshop PSB support. In order to save your Photoshop scenes as PSBs, simply update your `templates.yml` file entries for Photoshop (`photoshop_shot_*` and `photoshop_asset_*`) to use the extension `.psb`. Note that you **won't** be able to use `.psd` and `.psb` at the same time for the same entity type. Also, you need the `tk-photoshop` engine's version to be **greater or equal to v0.3.0**.
+This release adds Photoshop PSB support. In order to save your Photoshop scenes as PSBs, simply update your `templates.yml` file entries for Photoshop (`photoshop_shot_*` and `photoshop_asset_*`) to use the extension `.psb`. Note that you **won't** be able to use `.psd` and `.psb` at the same time for the same entity type. Also, you need the `tk-photoshop` engine's version to be **greater or equal to v0.3.0**. Finally, you also need `tk-multi-publish` to be updated to **v0.6.6 or greater**.
 
 
 # v0.6.6
