@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.6.8
+Save-As no longer saves when ESC is pressed
+
+*Details:*
+
+- Previously, pressing ESC during a Save-As would result in the file being saved anyway as if Enter had been pressed.  This has now been fixed.
+
+
 # v0.6.7
 Adds Photoshop PSB support.
 
@@ -395,6 +403,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
