@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.6.10
+Fixed bug when key populated from the work area is optional, e.g. [_{Task}]
+
+*Details:*
+
+- This fixes the problem where files weren't being found when a key that is populated with a value from the current work area is optional in the work file template but absent from the file name on disk.
+
+
 # v0.6.9
 Fixed problem where Save-As would allow previous versions of a work file to be accidentally overwritten
 
@@ -411,6 +419,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
