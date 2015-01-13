@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.6.11
+Fixed issue with workfile version calculation
+
+*Details:*
+
+- When opening an older published file as the next version of a work file, the file manager would previously always try to open it as version '1'.  This would result in it trying to overwrite the actual version 1 of the work file if it existed.  This has now been fixed and the published file will be copied to the next valid version of the work file.
+
+
 # v0.6.10
 Fixed bug when key populated from the work area is optional, e.g. [_{Task}]
 
@@ -419,6 +427,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
