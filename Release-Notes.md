@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.6.14
+Fixed bug in work-file <-> publish matching
+
+*Details:*
+
+- Previously work-files were not being matched correctly against their corresponding publishes when the work template contained keys not present in the publish template. This could result in the publishes being lost in the UI.
+- This has now been fixed.
+
+
 # v0.6.13
 Fix to unicode strings causing Houdini operations to fail.
 
@@ -438,6 +447,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
