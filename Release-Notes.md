@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.7.2
+**2016-Apr-29**
+
+Fixed an issue where a user could save over an existing file when not all template fields could be resolved.
+
 # v0.7.1
 **2016-Feb-19**
 
@@ -471,6 +476,8 @@ App now defines that it is compatible with any engine.
 
 # v0.2.0
 First release to the Tank Store.
+
+
 
 
 
