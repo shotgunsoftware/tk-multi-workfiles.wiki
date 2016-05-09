@@ -4,11 +4,6 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v0.7.3
-**2016-May-05**
-
-Fixed a possible file overwrite bug.
-
-# v0.7.3
 **2016-May-5**
 
 Fixed an issue where a user could save over an existing file when not all template fields could be resolved.
